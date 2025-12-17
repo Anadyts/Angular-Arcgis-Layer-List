@@ -3,6 +3,10 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+   "lib": ["DOM", "DOM.Iterable", "ES2023"],
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "moduleResolution": "Bundler",
     "strict": true,
     "noImplicitOverride": true,
     "noPropertyAccessFromIndexSignature": true,
